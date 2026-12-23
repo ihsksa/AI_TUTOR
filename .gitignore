@@ -1,0 +1,24 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Generated embeddings and topic data
+data/*/
+data/*.npy
+
+# Do not upload the source PDF unless sharing is permitted
+Sound.pdf
+
+# Environment variables and secrets
+.env
+
+# macOS files
+.DS_Store
+
+# Test and editor files
+.pytest_cache/
+.vscode/
